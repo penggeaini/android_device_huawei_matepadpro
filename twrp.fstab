@@ -1,0 +1,14 @@
+/boot           emmc    /dev/block/by-name/boot              flags=backup=1;flashimg=1
+/cache          ext4    /dev/block/by-name/cache             flags=display="Cache";backup=1;wipeingui
+/data           f2fs    /dev/block/by-name/userdata          flags=encryptable;display="Data";backup=1;wipeingui;fsflags="inline_xattr"
+/misc           emmc    /dev/block/by-name/misc              flags=display="Misc"
+/metadata       ext4    /dev/block/by-name/metadata          flags=display="Metadata"
+/persist        ext4    /dev/block/by-name/persist           flags=display="Persist";backup=1
+/recovery       emmc    /dev/block/by-name/recovery          flags=backup=1;flashimg=1
+/system         ext4    /dev/block/by-name/system            flags=display="System";backup=1;wipeingui
+/vendor         ext4    /dev/block/by-name/vendor            flags=display="Vendor";backup=1;wipeingui
+/odm            ext4    /dev/block/by-name/odm               flags=display="ODM";backup=1;wipeingui
+/cust           ext4    /dev/block/by-name/cust              flags=display="Cust";backup=1;wipeingui
+/hw_product     ext4    /dev/block/by-name/hw_product        flags=display="HW_Product";backup=1;wipeingui
+/sdcard         vfat    /dev/block/mmcblk1p1   /dev/block/mmcblk1   flags=removable;storage;display="Micro SD"
+/usb-otg        vfat    /dev/block/sda1        /dev/block/sda       flags=removable;storage;display="USB-OTG"
